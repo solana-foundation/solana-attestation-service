@@ -45,9 +45,12 @@ jobs:
             | xargs -r cargo update --recursive
 
       - name: Verify audits pass
+        continue-on-error: true
         run: |
-          pnpm audit --ignore-unfixable
-          cargo audit
+          status=0
+          pnpm audit --ignore-unfixable || status=1
+          cargo audit || status=1
+          exit $status
 
       - uses: peter-evans/create-pull-request@15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8 # v8.1.2
         with:
@@ -57,6 +60,6 @@ jobs:
           commit-message: 'fix(deps): resolve pnpm and cargo audit advisories'
           title: 'fix(deps): resolve pnpm and cargo audit advisories'
           body: |
-            Automated by the `Audit Fix` workflow: `pnpm audit --ignore-unfixable --fix=override` for npm advisories and `cargo update -p --recursive` for vulnerable crates, then both audits re-run clean.
+            Automated by the `Audit Fix` workflow: `pnpm audit --ignore-unfixable --fix=override` for npm advisories and `cargo update -p --recursive` for vulnerable crates, then both audits re-run; anything still flagged has no compatible fix yet and is listed in the `Verify audits pass` step.
 
             Approve the pending workflow runs to start CI, and review forced overrides for major-version jumps before merging.
