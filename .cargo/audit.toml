@@ -1,4 +1,7 @@
 [advisories]
 # zstd 0.13 comes from solana-account-decoder, pulled in only by the Rust client's optional solana-rpc-client dependency.
 # Every stable Solana release up to 4.3.2 still pins zstd ^0.13.3; remove once one moves to zstd 0.14.
-ignore = ["RUSTSEC-2026-0391", "RUSTSEC-2026-0398", "RUSTSEC-2026-0403"]
+# curve25519-dalek 3.x/4.x are pinned by the Solana crates; the fix is 5.1.0. Only the
+# AVX-512 backend is affected, which needs a nightly build (4.x) or the simd_backend
+# feature (3.x); remove once Solana moves to dalek 5.x.
+ignore = ["RUSTSEC-2026-0391", "RUSTSEC-2026-0398", "RUSTSEC-2026-0403", "RUSTSEC-2026-0620"]
