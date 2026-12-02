@@ -13,53 +13,6 @@ concurrency:
   group: audit-fix
   cancel-in-progress: false
 
-env:
-  CARGO_TERM_COLOR: always
-
 jobs:
   audit-fix:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ./.github/actions/setup
-        with:
-          enable-rust-cache: 'false'
-          install-solana: 'false'
-          install-just: 'false'
-          install-pnpm-dependencies: 'false'
-      - uses: taiki-e/install-action@645d1ab48b3cb8591684a8b730b2ccf4cb3f9568 # v2.87.33
-        with:
-          tool: cargo-audit
-
-      - name: Override vulnerable pnpm packages
-        run: |
-          pnpm audit --ignore-unfixable --fix=override || true
-          pnpm install --lockfile-only
-
-      - name: Update vulnerable crates
-        run: |
-          cargo audit --json \
-            | jq -r '.vulnerabilities.list[].package | "--package=\(.name)@\(.version)"' \
-            | sort -u \
-            | xargs -r cargo update --recursive
-
-      - name: Verify audits pass
-        continue-on-error: true
-        run: |
-          status=0
-          pnpm audit --ignore-unfixable || status=1
-          cargo audit || status=1
-          exit $status
-
-      - uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
-        with:
-          branch: fix/audit-advisories
-          delete-branch: true
-          sign-commits: true
-          commit-message: 'fix(deps): resolve pnpm and cargo audit advisories'
-          title: 'fix(deps): resolve pnpm and cargo audit advisories'
-          body: |
-            Automated by the `Audit Fix` workflow: `pnpm audit --ignore-unfixable --fix=override` for npm advisories and `cargo update -p --recursive` for vulnerable crates, then both audits re-run; anything still flagged has no compatible fix yet and is listed in the `Verify audits pass` step.
-
-            Approve the pending workflow runs to start CI, and review forced overrides for major-version jumps before merging.
+    uses: solana-foundation/github-workflows/.github/workflows/audit-fix.yml@v0.6.0
