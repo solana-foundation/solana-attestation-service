@@ -1,0 +1,10 @@
+packages:
+  - group: kit
+  - group: codama-ts
+  - group: pinocchio
+  - group: litesvm
+  - group: codama
+  - group: solana
+policy:
+  breaking: always-attempt
+  cooldownDays: 3
