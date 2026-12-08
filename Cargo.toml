@@ -30,7 +30,7 @@ codegen-units = 1
 
 [workspace.dependencies]
 borsh = "1.5.5"
-codama = "0.9.3"
+codama = "1.0.0"
 const-crypto = "0.3.0"
 litesvm = "0.18.1"
 num-derive = "0.4"

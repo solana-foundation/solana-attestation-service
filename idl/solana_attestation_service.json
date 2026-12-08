@@ -1,11 +1,9 @@
 {
-  "additionalPrograms": [],
   "kind": "rootNode",
   "program": {
     "accounts": [
       {
         "data": {
-          "fields": [],
           "kind": "structTypeNode"
         },
         "kind": "accountNode",
@@ -17,7 +15,6 @@
       },
       {
         "data": {
-          "fields": [],
           "kind": "structTypeNode"
         },
         "kind": "accountNode",
@@ -29,7 +26,6 @@
       },
       {
         "data": {
-          "fields": [],
           "kind": "structTypeNode"
         },
         "kind": "accountNode",
@@ -41,7 +37,6 @@
       },
       {
         "data": {
-          "fields": [],
           "kind": "structTypeNode"
         },
         "kind": "accountNode",
@@ -278,8 +273,6 @@
         }
       }
     ],
-    "constants": [],
-    "definedTypes": [],
     "errors": [
       {
         "code": 0,
@@ -480,6 +473,10 @@
               "number": 0
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -616,6 +613,10 @@
               "number": 1
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -743,6 +744,10 @@
               "number": 2
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -818,6 +823,10 @@
               "number": 3
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -908,6 +917,10 @@
               "number": 4
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -999,6 +1012,10 @@
               "number": 5
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1155,6 +1172,10 @@
               "number": 6
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1275,6 +1296,10 @@
               "number": 7
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1358,8 +1383,7 @@
               "pda": {
                 "kind": "pdaLinkNode",
                 "name": "sasAuthority"
-              },
-              "seeds": []
+              }
             },
             "docs": [
               "Program derived address used as program signer authority"
@@ -1397,6 +1421,10 @@
               "number": 9
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1570,8 +1598,7 @@
               "pda": {
                 "kind": "pdaLinkNode",
                 "name": "sasAuthority"
-              },
-              "seeds": []
+              }
             },
             "docs": [
               "Program derived address used as program signer authority"
@@ -1627,6 +1654,10 @@
               "number": 10
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1828,8 +1859,7 @@
               "pda": {
                 "kind": "pdaLinkNode",
                 "name": "sasAuthority"
-              },
-              "seeds": []
+              }
             },
             "docs": [
               "Program derived address used as program signer authority"
@@ -1866,6 +1896,10 @@
               "number": 11
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -1905,6 +1939,10 @@
               "number": 228
             },
             "defaultValueStrategy": "omitted",
+            "display": {
+              "kind": "structFieldDisplayNode",
+              "skip": "always"
+            },
             "kind": "instructionArgumentNode",
             "name": "discriminator",
             "type": {
@@ -2126,5 +2164,5 @@
     "version": "2.0.0"
   },
   "standard": "codama",
-  "version": "1.6.0"
+  "version": "1.8.0"
 }
