@@ -2718,9 +2718,9 @@ dependencies = [
 
 [[package]]
 name = "pinocchio-associated-token-account"
-version = "0.5.0"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "79166e06610ec0acb75ac5f9f05c38518020a6ec5bd3f2eb325c2ae771d8fb71"
+checksum = "6a7fb10ff1c45b804c1b6131eb44aca7e54b4bc6833b1f3dd40fd7f1b654cf8e"
 dependencies = [
  "solana-account-view",
  "solana-address 2.8.0",
