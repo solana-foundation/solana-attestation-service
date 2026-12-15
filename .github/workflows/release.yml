@@ -60,7 +60,7 @@ jobs:
         run: just check-generated
 
       - name: Build verified program
-        uses: solana-foundation/github-actions/build-verified@e6ed2eb93c55eca911dbc711fb08683b42926a28
+        uses: solana-foundation/github-actions/build-verified@8212a4f3538d5394739ed89d9f381f04da5692af
         with:
           program: ${{ env.PROGRAM }}
 
@@ -68,7 +68,7 @@ jobs:
       # Solana installer) and the build have run, so deploy credentials are never
       # present in the environment while untrusted setup or build code executes.
       - name: Load deploy config from Doppler
-        uses: dopplerhq/secrets-fetch-action@451892f16195f9ac360e1a5bcbf0b5fd0e957534 # v2.0.0
+        uses: dopplerhq/secrets-fetch-action@b2b4eeeab4991d60546bcba16f46a189eda9e764 # v2.0.1
         with:
           auth-method: oidc
           doppler-identity-id: ${{ vars.DOPPLER_SERVICE_IDENTITY_ID }}
@@ -91,7 +91,7 @@ jobs:
 
       - id: prepare-squads-release
         name: Prepare Squads release buffers
-        uses: solana-foundation/github-actions/prepare-squads-release@e6ed2eb93c55eca911dbc711fb08683b42926a28
+        uses: solana-foundation/github-actions/prepare-squads-release@8212a4f3538d5394739ed89d9f381f04da5692af
         with:
           program: ${{ env.PROGRAM }}
           program-id: ${{ env.PROGRAM_ID }}
@@ -103,7 +103,7 @@ jobs:
 
       - id: export-verify-tx
         name: Export verify PDA transaction
-        uses: solana-foundation/github-actions/verify-build@e6ed2eb93c55eca911dbc711fb08683b42926a28
+        uses: solana-foundation/github-actions/verify-build@8212a4f3538d5394739ed89d9f381f04da5692af
         with:
           program: ${{ env.PROGRAM }}
           program-id: ${{ env.PROGRAM_ID }}
