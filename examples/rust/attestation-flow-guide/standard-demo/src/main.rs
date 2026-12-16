@@ -2,7 +2,6 @@ use std::time::{SystemTime, UNIX_EPOCH};
 
 use anyhow::Result;
 use borsh::{BorshDeserialize, BorshSerialize};
-use solana_account::from_account;
 use solana_address::Address;
 use solana_commitment_config::CommitmentConfig;
 use solana_compute_budget_interface::ComputeBudgetInstruction;
@@ -261,7 +260,7 @@ impl SasDemo {
 
     fn chain_now(&self) -> Option<i64> {
         let account = self.rpc_client.get_account(&clock::ID).ok()?;
-        from_account::<Clock, _>(&account).map(|clock| clock.unix_timestamp)
+        account.deserialize_data::<Clock>().ok().map(|clock| clock.unix_timestamp)
     }
 
     fn verify_attestation(
