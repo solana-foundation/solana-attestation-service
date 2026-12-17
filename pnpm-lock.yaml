@@ -116,14 +116,14 @@ importers:
   .:
     dependencies:
       '@codama/renderers-js':
-        specifier: ~2.5.0
-        version: 2.5.0(typescript@5.9.3)
+        specifier: ~2.9.1
+        version: 2.9.1(typescript@5.9.3)
       '@codama/renderers-rust':
-        specifier: ~3.1.3
-        version: 3.1.3(chokidar@3.6.0)(typescript@5.9.3)
+        specifier: ~3.2.1
+        version: 3.2.1(chokidar@3.6.0)(typescript@5.9.3)
       codama:
-        specifier: ^1.11.0
-        version: 1.11.0
+        specifier: ^1.11.1
+        version: 1.11.1
     devDependencies:
       '@solana-config/oxc':
         specifier: ^0.1.1
@@ -182,12 +182,16 @@ importers:
 
 packages:
 
-  '@codama/cli@1.6.3':
-    resolution: {integrity: sha512-VSL/5hshedUUq9RmWgq/Q8GpeTfiJkr9LBejhK0I6n1+my5Mr8GFo1p66cqV5Rz7KS1m8UUiM8QZxmUwwEdioA==}
+  '@codama/cli@1.6.4':
+    resolution: {integrity: sha512-NJQag6ClrjUJaaSWXcTT7nGnAh8uybzTT2uJqTGw/oBblymbd/hM78KwRw5Bs5OGIEAqilu7XPJovpobLM0oiw==}
     hasBin: true
 
   '@codama/errors@1.11.0':
     resolution: {integrity: sha512-JVEgRdHTuTER9eb0Y6uGhG2UHN9LRKA4gj9Wiijvsnj8mxhaweLbbqyJcBAWUvx95yo+CsvHJdItS/7TY0Loxg==}
+    hasBin: true
+
+  '@codama/errors@1.11.1':
+    resolution: {integrity: sha512-ZeZWFdAUYMPwUwBjjyzGGCHp9MWxxGUaieq5mbGRrRot8fKvJw/Ags6QGjWJl8XhgmMpn8T/ZG5nz2kJjq1e6g==}
     hasBin: true
 
   '@codama/fragments@1.0.0':
@@ -196,28 +200,37 @@ packages:
   '@codama/node-types@1.11.0':
     resolution: {integrity: sha512-QfTvw+q8TLHHHAKvmbhklYTcb5dnO8PO8I4HaON5j/nWSM999r46nTOSyOx8yQ5kPN/mBJy3lpU93cvVrDrmNg==}
 
+  '@codama/node-types@1.11.1':
+    resolution: {integrity: sha512-q67jea+LrJdnYNQGANl3enuaq3AVNEb8zSHVqSQOY81bvXiurbiNCIQAFEb7tEl6qqJnZjHssYUEoeEbwikKHg==}
+
   '@codama/nodes@1.11.0':
     resolution: {integrity: sha512-u9Gd42ovraxtYts1+B80fO9PumGlpj3wOazStiI/bckjDJs4ytedfkR47vEfYTdy5P3uD152RLr/0t+Cs7ts5A==}
+
+  '@codama/nodes@1.11.1':
+    resolution: {integrity: sha512-TNgZpYFEwQNYx2Xq35SVNOa/0HpGNcjO2AC1w7K3j4BOumz3Cmv3/qXzn8kJUO91sbuy9Eh0h1Ekqco+IjevWw==}
 
   '@codama/renderers-core@1.4.1':
     resolution: {integrity: sha512-L/mNuzP29emEz9O2+tghToNvtTnfjpenJ984LrnRi4p8uonf3vOROUzDE+9w5httoowQt0YHCxFvQ8DP5lK0DQ==}
 
-  '@codama/renderers-js@2.5.0':
-    resolution: {integrity: sha512-Jh7qkU4jim2YX7JZujSzlMsmi8PIfGW4ZVLF69uq6EmGZJ48oxRR9zVGc1BxYWH3PHxRQsJCLlEzRKqb93XGcA==}
+  '@codama/renderers-js@2.9.1':
+    resolution: {integrity: sha512-+j1q8WLW3BIcHIbf0yDQGKUcsHGVBdCSTtMsEd0O8EFeNADiJ2fpevftSEfxRx8QeNylOfHuJm8P2EQQuhzeqw==}
     engines: {node: '>=20.18.0'}
 
-  '@codama/renderers-rust@3.1.3':
-    resolution: {integrity: sha512-z5hPKlqT/0umZOdVMZfRw03mfN/GkdZ0z646cIComcosDk4VKTO4AFr98sg1L/aO5MXfoBrTfNOqYzD1fyUotg==}
+  '@codama/renderers-rust@3.2.1':
+    resolution: {integrity: sha512-NXs8wzzDFQ+QCREmTefgPIwb7W3h08q5RdT8hCSA017scFJ9HQOzOXDMbLrq6E8V8MjUW9nD54CTLI/X5A0orA==}
     engines: {node: '>=20.18.0'}
 
-  '@codama/validators@1.11.0':
-    resolution: {integrity: sha512-aOv+DL01aUkg7lW4N1A37NZ6cpWdNvlYV0M6FSP7IhqX4h3wsdnoBWMp5pRbZKYlJp78uF1dG9+W5U7l9SKxOg==}
+  '@codama/validators@1.11.1':
+    resolution: {integrity: sha512-rBX6XDhFnny3lcWVW+XlV5e0tIuvJaY0M/vojsyuyP9l2ZYSQG3/myK2w/TJGduiS0AXudJxtSQKXTs+uxVqHg==}
 
   '@codama/visitors-core@1.11.0':
     resolution: {integrity: sha512-hF3d9JocVx4kRWgMNRTbL/4yq56z31l+C2JKRoRTJ6IlOZESlqUxUcU8HeuoR/2zXbsWTIMnvxFlfTemCOGvgg==}
 
-  '@codama/visitors@1.11.0':
-    resolution: {integrity: sha512-2Xfkqk3fxiPL69gi24HThCV8cflWq94pGf+4rmDx9SmPtvK5wfOVQ6J68d47T1/FuVTsFJ8R41ZVfaoGZ/CBRg==}
+  '@codama/visitors-core@1.11.1':
+    resolution: {integrity: sha512-RT4eEHlitb2MMLVJz9XNDtEhCr6nUmbDxE+4BvEg6FiwmWysClNFnrF2UruC5peeLsMrjiH3FsLdXYVsOkf8vw==}
+
+  '@codama/visitors@1.11.1':
+    resolution: {integrity: sha512-mknwY1ML3m3TkpNpLlliqy6TidR9U42DymOjlUopsqKgOgg9VUw8x2fnz1/vciKfWWuqmLL1Ib47th1mc03ebw==}
 
   '@cspotcode/source-map-support@0.8.1':
     resolution: {integrity: sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw==}
@@ -858,24 +871,6 @@ packages:
       typescript:
         optional: true
 
-  '@solana/codecs-core@7.1.1':
-    resolution: {integrity: sha512-C1UOAQ7LH8RuCTfaij6hthTZeBlpp8GuD2g9Nag/xgiNKJGvAfVrcorb+kO/sufdYI8Lu+BiVvPeKOjQDQiKqg==}
-    engines: {node: '>=20.18.0'}
-    peerDependencies:
-      typescript: '>=5.4.0'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@solana/codecs-core@8.3.0':
-    resolution: {integrity: sha512-rpt01CPeF4FhTTJHyr0Tr4n8U1shYPhe7q2mcmTYyKPATYAkyb5CLHnYKnN6LO71EZSFq3Y2Wm27rwWcBvAJzg==}
-    engines: {node: '>=20.18.0'}
-    peerDependencies:
-      typescript: '>=5.4.0'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
   '@solana/codecs-core@8.6.0':
     resolution: {integrity: sha512-1N2XZ1yCJGmdTE3g5Fh6/UOE6y46qing+7CZpxfrgB4Q+1l+R/d0z4G15IpQUNl3vzqML8CFF791f/A1XSVmJA==}
     engines: {node: '>=20.18.0'}
@@ -894,54 +889,12 @@ packages:
       typescript:
         optional: true
 
-  '@solana/codecs-numbers@7.1.1':
-    resolution: {integrity: sha512-TWWrQq6Wp5Yf5bSc6RbxDDYCRUBBmRtRgjvUMHGp0P9K+4uFwxllRjSZFzBPHgXj3UTeZmFJdcoD271QhAgibg==}
-    engines: {node: '>=20.18.0'}
-    peerDependencies:
-      typescript: '>=5.4.0'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@solana/codecs-numbers@8.3.0':
-    resolution: {integrity: sha512-12u+Y9ERE+gqraV1g0BP/5QxbamukFub05kyj3d3s6V/26ZEby6ReHJ8yuKtPl9fIUnfoQ2M4+th/7u5+5v14w==}
-    engines: {node: '>=20.18.0'}
-    peerDependencies:
-      typescript: '>=5.4.0'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
   '@solana/codecs-numbers@8.6.0':
     resolution: {integrity: sha512-GRIArvWJiYxH5w1RMKn7IOCLy0uYB/WRT2kFW/uyXHzL1VNFyud2BIzG0D3iM+AxTd85SdS/x93aV7NEw0mTOQ==}
     engines: {node: '>=20.18.0'}
     peerDependencies:
       typescript: '>=5.4.0'
     peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@solana/codecs-strings@7.1.1':
-    resolution: {integrity: sha512-6qWl+atG60D2LmP47GyGapQFhVsG1sVhVrEaM3lV09vwrGOMeOZARZ4ObaQ5m6uQmM04G+f8dY9d17nCMbGHGg==}
-    engines: {node: '>=20.18.0'}
-    peerDependencies:
-      fastestsmallesttextencoderdecoder: ^1.0.22
-      typescript: '>=5.4.0'
-    peerDependenciesMeta:
-      fastestsmallesttextencoderdecoder:
-        optional: true
-      typescript:
-        optional: true
-
-  '@solana/codecs-strings@8.3.0':
-    resolution: {integrity: sha512-S7rZrc1B90AS0QVRlo6+6cX2t+0TGtsadsPWdfA7tXcaDKQfQn4C/6OJxJ7/n8ugw8LMgGC+Xcs81ii4nIp6aQ==}
-    engines: {node: '>=20.18.0'}
-    peerDependencies:
-      fastestsmallesttextencoderdecoder: ^1.0.22
-      typescript: '>=5.4.0'
-    peerDependenciesMeta:
-      fastestsmallesttextencoderdecoder:
-        optional: true
       typescript:
         optional: true
 
@@ -960,26 +913,6 @@ packages:
   '@solana/codecs@8.6.0':
     resolution: {integrity: sha512-7vUVLdYlTay3rsijiBPN4g992V8RXbgY2DNAXrsE6eHFnwaX8gzdDNASgF4Z0mbgNC026qdLG6LTY4l16tvE8g==}
     engines: {node: '>=20.18.0'}
-    peerDependencies:
-      typescript: '>=5.4.0'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@solana/errors@7.1.1':
-    resolution: {integrity: sha512-q35qck8rBnNvJlPU00mnHEQm7gWvghzYz8khqVoLhjgodTzGp46VqnIOyI1LXOAF6XDal58bMNDO980MQgq8yw==}
-    engines: {node: '>=20.18.0'}
-    hasBin: true
-    peerDependencies:
-      typescript: '>=5.4.0'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@solana/errors@8.3.0':
-    resolution: {integrity: sha512-XsoQ5ThBOwfMz1KS7I2zZoduLxUYFe+NHuRAm/gt+uk44nnXqwzNJHo/9GEMqJqxafViqvfRZ35GF1fDkwW32Q==}
-    engines: {node: '>=20.18.0'}
-    hasBin: true
     peerDependencies:
       typescript: '>=5.4.0'
     peerDependenciesMeta:
@@ -1470,12 +1403,16 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
-  codama@1.11.0:
-    resolution: {integrity: sha512-h8IjY8s1yNAA87aeA7D63SbZd9Be1lwfjp7r4pO3b8qwlYL+OKrZxEcErUyeMaXkpH8vKJUotRNlRKFsV1YVTg==}
+  codama@1.11.1:
+    resolution: {integrity: sha512-+0Sc+rqTzF6qDjEGOcGj0u0fHZUjr0iwEzcG4PA8/2yRp3VA87N0L299BdwW3EarFZ6CB+Mn9AhDya8C8Sqw9w==}
     hasBin: true
 
   commander@15.0.0:
     resolution: {integrity: sha512-z67u4ZhzCL/Tydu1lJARtEZYWbWaN7oYLHbsuzocr6y4N6WZAagG3RQ4FW61V1/0+jImpj293XfrcYnd1qxtPg==}
+    engines: {node: '>=22.12.0'}
+
+  commander@15.1.0:
+    resolution: {integrity: sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==}
     engines: {node: '>=22.12.0'}
 
   commander@4.1.1:
@@ -1969,12 +1906,12 @@ packages:
 
 snapshots:
 
-  '@codama/cli@1.6.3':
+  '@codama/cli@1.6.4':
     dependencies:
-      '@codama/nodes': 1.11.0
-      '@codama/visitors': 1.11.0
-      '@codama/visitors-core': 1.11.0
-      commander: 15.0.0
+      '@codama/nodes': 1.11.1
+      '@codama/visitors': 1.11.1
+      '@codama/visitors-core': 1.11.1
+      commander: 15.1.0
       picocolors: 1.1.1
       prompts: 2.4.2
 
@@ -1984,16 +1921,29 @@ snapshots:
       commander: 15.0.0
       picocolors: 1.1.1
 
+  '@codama/errors@1.11.1':
+    dependencies:
+      '@codama/node-types': 1.11.1
+      commander: 15.1.0
+      picocolors: 1.1.1
+
   '@codama/fragments@1.0.0':
     dependencies:
       '@codama/errors': 1.11.0
 
   '@codama/node-types@1.11.0': {}
 
+  '@codama/node-types@1.11.1': {}
+
   '@codama/nodes@1.11.0':
     dependencies:
       '@codama/errors': 1.11.0
       '@codama/node-types': 1.11.0
+
+  '@codama/nodes@1.11.1':
+    dependencies:
+      '@codama/errors': 1.11.1
+      '@codama/node-types': 1.11.1
 
   '@codama/renderers-core@1.4.1':
     dependencies:
@@ -2002,27 +1952,27 @@ snapshots:
       '@codama/nodes': 1.11.0
       '@codama/visitors-core': 1.11.0
 
-  '@codama/renderers-js@2.5.0(typescript@5.9.3)':
+  '@codama/renderers-js@2.9.1(typescript@5.9.3)':
     dependencies:
       '@codama/errors': 1.11.0
       '@codama/nodes': 1.11.0
       '@codama/renderers-core': 1.4.1
       '@codama/visitors-core': 1.11.0
-      '@solana/codecs-strings': 8.3.0(typescript@5.9.3)
+      '@solana/codecs-strings': 8.6.0(typescript@5.9.3)
       prettier: 3.9.10
       semver: 7.8.6
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
       - typescript
 
-  '@codama/renderers-rust@3.1.3(chokidar@3.6.0)(typescript@5.9.3)':
+  '@codama/renderers-rust@3.2.1(chokidar@3.6.0)(typescript@5.9.3)':
     dependencies:
       '@codama/errors': 1.11.0
       '@codama/nodes': 1.11.0
       '@codama/renderers-core': 1.4.1
       '@codama/visitors-core': 1.11.0
       '@iarna/toml': 2.2.5
-      '@solana/codecs-strings': 7.1.1(typescript@5.9.3)
+      '@solana/codecs-strings': 8.6.0(typescript@5.9.3)
       nunjucks: 3.2.4(chokidar@3.6.0)
       semver: 7.8.6
     transitivePeerDependencies:
@@ -2030,11 +1980,11 @@ snapshots:
       - fastestsmallesttextencoderdecoder
       - typescript
 
-  '@codama/validators@1.11.0':
+  '@codama/validators@1.11.1':
     dependencies:
-      '@codama/errors': 1.11.0
-      '@codama/nodes': 1.11.0
-      '@codama/visitors-core': 1.11.0
+      '@codama/errors': 1.11.1
+      '@codama/nodes': 1.11.1
+      '@codama/visitors-core': 1.11.1
 
   '@codama/visitors-core@1.11.0':
     dependencies:
@@ -2042,11 +1992,17 @@ snapshots:
       '@codama/nodes': 1.11.0
       json-stable-stringify: 1.3.0
 
-  '@codama/visitors@1.11.0':
+  '@codama/visitors-core@1.11.1':
     dependencies:
-      '@codama/errors': 1.11.0
-      '@codama/nodes': 1.11.0
-      '@codama/visitors-core': 1.11.0
+      '@codama/errors': 1.11.1
+      '@codama/nodes': 1.11.1
+      json-stable-stringify: 1.3.0
+
+  '@codama/visitors@1.11.1':
+    dependencies:
+      '@codama/errors': 1.11.1
+      '@codama/nodes': 1.11.1
+      '@codama/visitors-core': 1.11.1
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -2399,18 +2355,6 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  '@solana/codecs-core@7.1.1(typescript@5.9.3)':
-    dependencies:
-      '@solana/errors': 7.1.1(typescript@5.9.3)
-    optionalDependencies:
-      typescript: 5.9.3
-
-  '@solana/codecs-core@8.3.0(typescript@5.9.3)':
-    dependencies:
-      '@solana/errors': 8.3.0(typescript@5.9.3)
-    optionalDependencies:
-      typescript: 5.9.3
-
   '@solana/codecs-core@8.6.0(typescript@5.9.3)':
     dependencies:
       '@solana/errors': 8.6.0(typescript@5.9.3)
@@ -2425,40 +2369,10 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  '@solana/codecs-numbers@7.1.1(typescript@5.9.3)':
-    dependencies:
-      '@solana/codecs-core': 7.1.1(typescript@5.9.3)
-      '@solana/errors': 7.1.1(typescript@5.9.3)
-    optionalDependencies:
-      typescript: 5.9.3
-
-  '@solana/codecs-numbers@8.3.0(typescript@5.9.3)':
-    dependencies:
-      '@solana/codecs-core': 8.3.0(typescript@5.9.3)
-      '@solana/errors': 8.3.0(typescript@5.9.3)
-    optionalDependencies:
-      typescript: 5.9.3
-
   '@solana/codecs-numbers@8.6.0(typescript@5.9.3)':
     dependencies:
       '@solana/codecs-core': 8.6.0(typescript@5.9.3)
       '@solana/errors': 8.6.0(typescript@5.9.3)
-    optionalDependencies:
-      typescript: 5.9.3
-
-  '@solana/codecs-strings@7.1.1(typescript@5.9.3)':
-    dependencies:
-      '@solana/codecs-core': 7.1.1(typescript@5.9.3)
-      '@solana/codecs-numbers': 7.1.1(typescript@5.9.3)
-      '@solana/errors': 7.1.1(typescript@5.9.3)
-    optionalDependencies:
-      typescript: 5.9.3
-
-  '@solana/codecs-strings@8.3.0(typescript@5.9.3)':
-    dependencies:
-      '@solana/codecs-core': 8.3.0(typescript@5.9.3)
-      '@solana/codecs-numbers': 8.3.0(typescript@5.9.3)
-      '@solana/errors': 8.3.0(typescript@5.9.3)
     optionalDependencies:
       typescript: 5.9.3
 
@@ -2482,20 +2396,6 @@ snapshots:
       typescript: 5.9.3
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
-
-  '@solana/errors@7.1.1(typescript@5.9.3)':
-    dependencies:
-      chalk: 5.6.2
-      commander: 15.0.0
-    optionalDependencies:
-      typescript: 5.9.3
-
-  '@solana/errors@8.3.0(typescript@5.9.3)':
-    dependencies:
-      chalk: 5.6.2
-      commander: 15.0.0
-    optionalDependencies:
-      typescript: 5.9.3
 
   '@solana/errors@8.6.0(typescript@5.9.3)':
     dependencies:
@@ -3067,15 +2967,17 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  codama@1.11.0:
+  codama@1.11.1:
     dependencies:
-      '@codama/cli': 1.6.3
-      '@codama/errors': 1.11.0
-      '@codama/nodes': 1.11.0
-      '@codama/validators': 1.11.0
-      '@codama/visitors': 1.11.0
+      '@codama/cli': 1.6.4
+      '@codama/errors': 1.11.1
+      '@codama/nodes': 1.11.1
+      '@codama/validators': 1.11.1
+      '@codama/visitors': 1.11.1
 
   commander@15.0.0: {}
+
+  commander@15.1.0: {}
 
   commander@4.1.1: {}
 

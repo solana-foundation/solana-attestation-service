@@ -49,6 +49,6 @@
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
-    "@solana/kit": "^8.0.0"
+    "@solana/kit": "^8.5.0"
   }
 }
