@@ -9,7 +9,7 @@ edition = "2021"
 anyhow = "1.0"
 borsh = { version = "1.5.5", features = ["derive"] }
 solana-account = { version = "5.4.0", features = ["bincode"] }
-solana-address = { version = "2.9.1", features = ["curve25519"] }
+solana-address = { version = "2.10.0", features = ["curve25519"] }
 solana-attestation = { version = "2.0.0", path = "../../../../clients/rust" }
 solana-commitment-config = "3.1.1"
 solana-compute-budget-interface = "3.1"
@@ -17,7 +17,7 @@ solana-instruction = "4.0.0"
 solana-keypair = "4.0.1"
 solana-message = "6.0.0"
 solana-native-token = "3.0"
-solana-rpc-client = "~4.5.0"
+solana-rpc-client = "~4.5.1"
 solana-signer = "4.0.0"
 solana-sysvar = { version = "5.0.0", features = ["serde"] }
 solana-transaction = "6.0.0"
