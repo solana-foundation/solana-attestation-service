@@ -7,7 +7,7 @@
   "description": "Solana Attestation Service",
   "repository": "git@github.com:solana-foundation/solana-attestation-service.git",
   "license": "MIT",
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.10.0",
   "scripts": {
     "generate-clients": "node ./scripts/generate-clients.ts",
     "generate-idl": "cd program && GENERATE_IDL=1 cargo check",
