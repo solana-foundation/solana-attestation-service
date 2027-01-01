@@ -69,7 +69,7 @@ jobs:
 
       - name: Publish Rust client crate
         id: cargo_publish
-        uses: solana-foundation/github-actions/cargo-publish@8212a4f3538d5394739ed89d9f381f04da5692af # v0.2.17
+        uses: solana-foundation/github-actions/cargo-publish@9621c653fdb3e5265984d1d77e8eb15b57995898 # v0.2.19
         with:
           package: solana-attestation
           working-directory: clients/rust
